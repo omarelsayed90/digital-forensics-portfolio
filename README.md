@@ -1,48 +1,40 @@
-# Digital Forensics Portfolio
+# Digital Forensics & Cybersecurity Portfolio
 
-A responsive portfolio for Omar ElSayed, built around four individual Digital Forensics coursework activities.
+A responsive student portfolio for Omar ElSayed.
 
 ## Website
 
-Expected GitHub Pages address (after Pages is enabled):
+Expected GitHub Pages address:
 
 https://omarelsayed90.github.io/digital-forensics-portfolio/
 
-## Revised submission package
+## Projects
 
-The current package prepared from the four supplied activity reports includes revised Word reports and PDF copies, three PowerPoint decks, presenter notes, a practical-completion checklist, and a blank media-sanitization certificate.
+### Digital Forensics coursework
 
-| Activity | Revised report body length | Presentation / practical component | Outstanding real-world work |
-|---|---:|---|---|
-| 1. NICE Framework | 7 pages | 9-slide presentation | Verify official KST relationships and statements before submission; add presenter name and rehearse. |
-| 2. Disk & File System Forensics | 11 pages | 6-slide live-demo support deck | Instructor-authorized image, actual execution, screenshots, hashes, peer-team validation, guide revisions, and demo. |
-| 3. Advertising incident | 12 pages | 10-slide presentation | Recheck and save source captures / access records; final review of cited source details. No system access or hacking. |
-| 4. Media sanitization | 8 pages | Blank one-page Sanitization Certificate | Instructor-approved test device, supervised method, genuine execution/validation evidence, and authorized signatures. |
+1. **NICE Framework Workforce Analysis** — three investigation-related work roles, official KST mapping, competency gaps, and certification pathways.
+2. **Disk & File System Forensics Lab** — an authorized forensic-image examination guide using FTK Imager, Autopsy / The Sleuth Kit, and SHA-256 integrity checks.
+3. **6th of October Advertising Incident** — open-source case analysis, source evaluation, an evidence acquisition and preservation plan, chain of custody, a timeline, and competing hypotheses.
+4. **NIST SP 800-88 Rev. 2 Media Sanitization** — Clear / Purge / Destroy comparison, HDD / SSD / USB selection reasoning, verification plan, and a blank sanitization certificate template.
 
-Page counts above exclude cover and reference pages. The certificate template is blank by design.
+### Additional cybersecurity projects and study areas
 
-## Project coverage
+5. **Active Directory Lab** — Windows Server 2022 environment for learning Active Directory enumeration and security testing in an isolated, authorized lab. The portfolio describes learning objectives; add real topology, screenshots, and findings only after documenting the actual lab.
+6. **Web Attacks — PortSwigger Web Security Academy** — study topics include SQL Injection (UNION-based, blind, error-based), XSS (reflected, stored, DOM-based), authentication weaknesses, path traversal, SSRF, race conditions, JWT weaknesses, and CSRF. These are presented as vulnerability classes for authorized Academy labs, not as instructions for attacking third-party systems.
 
-- NICE role selection and official KST mapping for Digital Evidence Analysis, Cybercrime Investigation, and Incident Response.
-- A controlled Disk and File System Forensics laboratory guide built around an authorized forensic image, FTK Imager, Autopsy / The Sleuth Kit, and SHA-256 integrity checks.
-- An open-source case analysis of the 6th of October District advertising incident, with primary/secondary source assessment, a reporting timeline, evidence preservation plan, chain of custody, hash register, and four testable hypotheses.
-- Media sanitization selection for HDD, SSD, and USB flash media aligned to NIST SP 800-88 Rev. 2.
+Official learning resource: [PortSwigger Web Security Academy](https://portswigger.net/web-security).
 
-## Important evidence-integrity boundary
+## Revised coursework files
 
-The reports and decks do not fabricate practical results. The disk-forensics image was not supplied with the original activity documents, so no actual filenames, hashes, recovered artefacts, or screenshots are claimed. No second-team validation was supplied. No physical device or sanitization tool output was provided, so the certificate remains blank and no sanitization is claimed.
+The complete revised reports, slide decks, presenter notes, checklist, and blank sanitization certificate are available in the separate submission-package archive produced for this conversation. Binary attachments are not stored in this repository at present; upload the files from the archive into a repository `downloads/` folder to make them available as direct public downloads from GitHub Pages.
 
-Perform evidence collection only with documented authority and within the approved case scope. For the sanitization activity, use only instructor-approved test media and a supervised method supported by the media manufacturer and applicable standard. Do not use personal, production, or evidence-bearing devices. Do not attempt to access or test the advertising provider or billboard systems.
+## Evidence integrity and authorization
 
-## Official references
-
-- [NIST NICE Framework](https://www.nist.gov/itl/applied-cybersecurity/nice)
-- [NICE Framework Components v2.2.0](https://csrc.nist.gov/csrc/media/Projects/cprt/documents/nice/v2-2-0_nf_components.json)
-- [NIST SP 800-88 Rev. 2](https://csrc.nist.gov/pubs/sp/800/88/r2/final)
-- [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final)
-- [Autopsy](https://www.autopsy.com/)
-- [The Sleuth Kit](https://www.sleuthkit.org/)
-- [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager)
+- Coursework descriptions distinguish report/planning work from practical tests that still require instructor-provided data.
+- Do not invent filenames, timestamps, hashes, recovered artefacts, peer-review results, or sanitization outcomes.
+- Use only authorized lab systems, instructor-approved evidence images, and instructor-approved test media.
+- Perform web-security learning in PortSwigger Academy labs or other systems where explicit permission exists.
+- Do not publish student IDs, credentials, private evidence, or personal device data.
 
 ## Enable GitHub Pages
 
@@ -50,6 +42,4 @@ Perform evidence collection only with documented authority and within the approv
 2. Choose **Deploy from a branch**.
 3. Select **main** and **/(root)**.
 4. Click **Save**.
-5. Use **Visit site** once the deployment is complete.
-
-The project files are committed to the public repository; the actual report and presentation package is provided separately for download from the conversation.
+5. Open **Visit site** after deployment completes.
