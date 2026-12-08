@@ -27,6 +27,7 @@ footer{padding:32px 0;background:#070d17;color:#91a0b3}.foot{display:flex;justif
 .status-card ul{margin:10px 0 0;padding-left:17px;color:#47576b;font-size:11px}
 .status-card li{margin:4px 0}
 .status-note{margin-top:16px;padding:15px 17px;border-radius:13px;background:#eafaf7;color:#315c5a;font-size:11px}
+.download-list{display:grid;gap:9px;margin-top:14px}.download-link{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:#f8fafc;color:#1d4254;text-decoration:none;font-size:12px;font-weight:750}.download-link:hover{border-color:var(--teal-dark);background:#effbf9}
 @media(max-width:650px){.status-grid{grid-template-columns:1fr}}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:35px}.profile{justify-self:start}.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.wrap{width:calc(100% - 30px)}.nav{min-height:64px}.menu{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px 22px;background:#0b1220;border-bottom:1px solid #ffffff22;flex-direction:column;align-items:flex-start;gap:17px}.links.open{display:flex}.hero{padding:68px 0}.lead{font-size:15px}section{padding:63px 0}.grid2,.cards{grid-template-columns:1fr}}
@@ -39,7 +40,7 @@ footer{padding:32px 0;background:#070d17;color:#91a0b3}.foot{display:flex;justif
 <a class="brand" href="#home"><span class="mark">DF</span><span>Digital Forensics</span></a>
 <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
 <nav class="links" id="links" aria-label="Main navigation">
-<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills &amp; Tools</a><a href="#method">Methodology</a><a class="outline" href="#projects">Explore work ↗</a>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#downloads">Downloads</a><a href="#skills">Skills &amp; Tools</a><a href="#method">Methodology</a><a class="outline" href="#projects">Explore work ↗</a>
 </nav></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid">
@@ -81,6 +82,31 @@ footer{padding:32px 0;background:#070d17;color:#91a0b3}.foot{display:flex;justif
 <article class="status-card"><div class="status-head"><h3>04 · NIST Media Sanitization</h3><span class="status-label">Demonstration pending</span></div><p>The revised report contains 8 body pages and includes a separate one-page blank Sanitization Certificate template, in both DOCX and PDF formats. It compares Clear, Purge, and Destroy and gives example selection reasoning for HDD, SSD, and USB media under NIST SP 800-88 Rev. 2.</p><ul><li>Use only an instructor-approved test device and supervised method supported by the manufacturer and applicable standard.</li><li>Record actual execution and validation evidence, including exceptions and final disposition.</li><li>Complete and sign the certificate only after authorized review; the current template is intentionally blank.</li></ul></article>
 </div>
 <div class="status-note"><strong>Integrity statement:</strong> The portfolio does not claim that the disk image was practically examined, that another team validated the lab guide, or that a storage device was sanitized. Those results must come from the actual authorized activities.</div>
+</div></section>
+<section class="projects" id="downloads"><div class="wrap"><div class="head"><div class="kicker">Downloadable coursework</div><h2 class="section-title">Reports, presentations, and supporting files.</h2><p>The revised files are included in the updated portfolio package. Add the package's <code>downloads/</code> folder to the root of this repository to activate these download links.</p></div>
+<div class="grid2">
+<article class="panel"><h3>Revised reports</h3><div class="download-list">
+<a class="download-link" href="downloads/Activity_1_NICE_Workforce_Analysis_Revised.docx">Activity 1 — NICE Report (Word)</a>
+<a class="download-link" href="downloads/Activity_1_NICE_Workforce_Analysis_Revised.pdf">Activity 1 — NICE Report (PDF)</a>
+<a class="download-link" href="downloads/Activity_2_Disk_and_File_System_Forensics_Lab_Guide_Revised.docx">Activity 2 — Disk Forensics Guide (Word)</a>
+<a class="download-link" href="downloads/Activity_2_Disk_and_File_System_Forensics_Lab_Guide_Revised.pdf">Activity 2 — Disk Forensics Guide (PDF)</a>
+<a class="download-link" href="downloads/Activity_3_6th_October_Advertising_Incident_Investigation_Revised.docx">Activity 3 — Incident Report (Word)</a>
+<a class="download-link" href="downloads/Activity_3_6th_October_Advertising_Incident_Investigation_Revised.pdf">Activity 3 — Incident Report (PDF)</a>
+<a class="download-link" href="downloads/Activity_4_NIST_SP_800-88_Rev2_Media_Sanitization_Revised.docx">Activity 4 — Sanitization Report (Word)</a>
+<a class="download-link" href="downloads/Activity_4_NIST_SP_800-88_Rev2_Media_Sanitization_Revised.pdf">Activity 4 — Sanitization Report (PDF)</a>
+</div></article>
+<article class="panel"><h3>Presentations &amp; templates</h3><div class="download-list">
+<a class="download-link" href="downloads/Activity_1_NICE_Framework_Presentation.pptx">Activity 1 — NICE Presentation (PPTX)</a>
+<a class="download-link" href="downloads/Activity_2_Disk_Forensics_Lab_Demo_Presentation.pptx">Activity 2 — Lab Demo Slides (PPTX)</a>
+<a class="download-link" href="downloads/Activity_3_Advertising_Incident_Presentation.pptx">Activity 3 — Incident Presentation (PPTX)</a>
+<a class="download-link" href="downloads/Presenter_Speaker_Notes.docx">Presenter Speaker Notes (Word)</a>
+<a class="download-link" href="downloads/Practical_Completion_Checklist.docx">Practical Completion Checklist (Word)</a>
+<a class="download-link" href="downloads/Practical_Completion_Checklist.pdf">Practical Completion Checklist (PDF)</a>
+<a class="download-link" href="downloads/Media_Sanitization_Certificate_Blank_Template.docx">Sanitization Certificate (Word template)</a>
+<a class="download-link" href="downloads/Media_Sanitization_Certificate_Blank_Template.pdf">Sanitization Certificate (PDF template)</a>
+</div></article>
+</div>
+<div class="status-note"><strong>Practical evidence:</strong> templates are not proof of execution. Actual screenshots, hashes, peer-review results, and sanitization outcomes must come from real instructor-authorized lab work.</div>
 </div></section>
 <section class="skills" id="skills"><div class="wrap"><div class="head"><div class="kicker">03 / Knowledge areas</div><h2 class="section-title">Concepts and tools covered in coursework.</h2><p>These areas reflect topics addressed in the supplied reports. They are presented as coursework focus areas, not claims of professional certification or independent operational experience.</p></div>
 <div class="grid2"><article class="panel"><h3>Core knowledge areas</h3><div class="skill-list"><span class="skill">Evidence integrity</span><span class="skill">Chain of custody</span><span class="skill">File-system artefacts</span><span class="skill">Timeline analysis</span><span class="skill">Evidence preservation</span><span class="skill">Open-source evaluation</span><span class="skill">NICE KST mapping</span><span class="skill">Incident evidence planning</span><span class="skill">Media sanitization</span><span class="skill">Verification &amp; validation</span><span class="skill">Active Directory</span><span class="skill">Windows Server 2022</span><span class="skill">Web Application Security</span><span class="skill">OWASP-style vulnerability concepts</span></div></article>
